@@ -17,6 +17,8 @@
 ## Project Layout
 ```text
 foundation_model_example/
+├── README.md                                  # Quickstart, process impact & execution guide
+├── AI_USAGE.md                                # AI usage disclosure, verification & safety guardrails
 ├── setup.cmd                                  # One-liner launcher (CMD / PowerShell)
 ├── setup.sh                                   # One-liner launcher (Git Bash / macOS / Linux / WSL)
 ├── .vscode/
@@ -76,3 +78,8 @@ Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) → **`Tasks: Run Task`** → sele
 | **Safe Sync (Stash + Rebase)** | `.\scripts\git\git-sync.ps1` | `./scripts/git/git-sync.sh` |
 | **Quick Checkpoint Commit** | `.\scripts\git\git-save.ps1 "feat: update config" -Push` | `./scripts/git/git-save.sh "feat: update config" --push` |
 | **Clean Merged Branches** | `.\scripts\git\git-clean-branches.ps1 -DryRun` | `./scripts/git/git-clean-branches.sh --dry-run` |
+
+---
+
+## AI Usage Disclosure
+See [AI_USAGE.md](./AI_USAGE.md) for details on AI contribution scope, local verification checks, and security/privacy guardrails.
