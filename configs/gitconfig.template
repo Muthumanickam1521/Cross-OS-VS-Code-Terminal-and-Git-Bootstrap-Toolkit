@@ -1,0 +1,19 @@
+[init]
+    defaultBranch = main
+[core]
+    editor = code --wait
+    quotepath = false
+[pull]
+    rebase = false
+[fetch]
+    prune = true
+[rerere]
+    enabled = true
+[color]
+    ui = auto
+[alias]
+    st = status -sb
+    lg = log --oneline --graph --decorate -n 20
+    last = log -1 HEAD --stat
+    unstage = restore --staged
+    branches = branch -vv

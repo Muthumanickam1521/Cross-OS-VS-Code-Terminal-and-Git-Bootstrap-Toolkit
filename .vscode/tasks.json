@@ -1,0 +1,90 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Terminals: Auto-Configure VS Code (User Settings)",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\terminals\\setup-vscode-terminals.ps1", "-Scope", "User"]
+      },
+      "linux": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/terminals/setup-vscode-terminals.sh", "--scope", "user"]
+      },
+      "osx": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/terminals/setup-vscode-terminals.sh", "--scope", "user"]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Terminals: Dry-Run Auto-Detect",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\terminals\\setup-vscode-terminals.ps1", "-DryRun"]
+      },
+      "linux": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/terminals/setup-vscode-terminals.sh", "--dry-run"]
+      },
+      "osx": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/terminals/setup-vscode-terminals.sh", "--dry-run"]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Doctor (Health & Environment Check)",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\git\\git-doctor.ps1"]
+      },
+      "linux": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-doctor.sh"]
+      },
+      "osx": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-doctor.sh"]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Sync Current Branch (Stash + Fetch + Pull Rebase)",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\git\\git-sync.ps1"]
+      },
+      "linux": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-sync.sh"]
+      },
+      "osx": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-sync.sh"]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Clean Merged Local Branches (Dry-Run)",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\git\\git-clean-branches.ps1", "-DryRun"]
+      },
+      "linux": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-clean-branches.sh", "--dry-run"]
+      },
+      "osx": {
+        "command": "bash",
+        "args": ["${workspaceFolder}/scripts/git/git-clean-branches.sh", "--dry-run"]
+      },
+      "problemMatcher": []
+    }
+  ]
+}

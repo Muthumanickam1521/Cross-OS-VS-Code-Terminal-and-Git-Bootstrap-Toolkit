@@ -1,0 +1,13 @@
+# Backup files created by auto-config scripts
+*.bak
+*.tmp
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/

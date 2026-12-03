@@ -1,0 +1,98 @@
+{
+  "terminal.integrated.shellIntegration.enabled": true,
+
+  "terminal.integrated.defaultProfile.windows": "Bash",
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": {
+      "path": [
+        "${env:ProgramFiles}\\Git\\bin\\bash.exe",
+        "${env:ProgramFiles(x86)}\\Git\\bin\\bash.exe",
+        "${env:LOCALAPPDATA}\\Programs\\Git\\bin\\bash.exe"
+      ],
+      "args": ["--login", "-i"],
+      "icon": "terminal-git-bash",
+      "overrideName": true
+    },
+    "Bash": {
+      "path": [
+        "${env:windir}\\System32\\bash.exe",
+        "${env:ProgramFiles}\\Git\\bin\\bash.exe",
+        "${env:ProgramFiles(x86)}\\Git\\bin\\bash.exe",
+        "${env:LOCALAPPDATA}\\Programs\\Git\\bin\\bash.exe"
+      ],
+      "args": ["-l"],
+      "icon": "terminal-bash"
+    },
+    "PowerShell": {
+      "path": [
+        "${env:ProgramFiles}\\PowerShell\\7\\pwsh.exe",
+        "${env:LOCALAPPDATA}\\Microsoft\\WindowsApps\\pwsh.exe",
+        "${env:windir}\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "${env:windir}\\Sysnative\\WindowsPowerShell\\v1.0\\powershell.exe"
+      ],
+      "args": ["-NoLogo"],
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\System32\\cmd.exe",
+        "${env:windir}\\Sysnative\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    }
+  },
+
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": ["/bin/bash", "/usr/bin/bash"],
+      "args": ["-l"],
+      "icon": "terminal-bash"
+    },
+    "zsh": {
+      "path": ["/bin/zsh", "/usr/bin/zsh"],
+      "args": ["-l"],
+      "icon": "terminal-bash"
+    },
+    "pwsh": {
+      "path": ["/usr/bin/pwsh", "/usr/local/bin/pwsh", "/snap/bin/pwsh"],
+      "args": ["-NoLogo"],
+      "icon": "terminal-powershell"
+    },
+    "sh": {
+      "path": "/bin/sh",
+      "icon": "terminal-linux"
+    }
+  },
+
+  "terminal.integrated.profiles.osx": {
+    "zsh": {
+      "path": ["/bin/zsh", "/opt/homebrew/bin/zsh", "/usr/local/bin/zsh"],
+      "args": ["-l"],
+      "icon": "terminal-bash"
+    },
+    "bash": {
+      "path": ["/opt/homebrew/bin/bash", "/usr/local/bin/bash", "/bin/bash"],
+      "args": ["-l"],
+      "icon": "terminal-bash"
+    },
+    "pwsh": {
+      "path": ["/usr/local/bin/pwsh", "/opt/homebrew/bin/pwsh"],
+      "args": ["-NoLogo"],
+      "icon": "terminal-powershell"
+    }
+  },
+
+  "terminal.integrated.env.windows": {
+    "PATH": "${env:PATH};${env:LOCALAPPDATA}\\Programs\\Git\\cmd;${env:ProgramFiles}\\Git\\cmd"
+  },
+  "terminal.integrated.env.linux": {
+    "PATH": "${env:PATH}:${env:HOME}/.local/bin:/usr/local/bin"
+  },
+  "terminal.integrated.env.osx": {
+    "PATH": "${env:PATH}:/opt/homebrew/bin:/usr/local/bin:${env:HOME}/.local/bin"
+  }
+}
